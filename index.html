@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Kenny Yip — Management Information Systems student focusing on data analytics, business systems, and user-centered web design.">
+  <title>Kenny Yip | MIS Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <nav class="nav-container" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Kenny Yip home">
+        <span class="brand-mark" aria-hidden="true">KY</span>
+        <span class="brand-text">Kenny Yip</span>
+      </a>
+
+      <div class="nav-links" id="nav-menu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="cmd-palette-btn" aria-label="Open quick search and portfolio assistant (Ctrl+K)" title="Quick Search (Ctrl+K)">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <span class="kbd-hint" aria-hidden="true">Ctrl+K</span>
+        </button>
+
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch to light mode" aria-pressed="false" title="Toggle theme">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a class="btn btn-sm btn-primary nav-resume-btn" href="assets/Kenny_Yip_Resume.pdf" download="Kenny_Yip_Resume.pdf">
+          Resume PDF
+        </a>
+
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </nav>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <a href="#home" class="mobile-link">Home</a>
+      <a href="#about" class="mobile-link">About &amp; Education</a>
+      <a href="#skills" class="mobile-link">Skills</a>
+      <a href="#projects" class="mobile-link">Projects</a>
+      <a href="#experience" class="mobile-link">Experience</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+      <a href="assets/Kenny_Yip_Resume.pdf" download="Kenny_Yip_Resume.pdf" class="btn btn-primary mobile-resume">Download Resume (PDF)</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Homepage / Hero -->
+    <section class="hero-section" id="home" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>MIS 3305 Portfolio &bull; Business &amp; Technology</span>
+          </div>
+          <h1 id="hero-heading">
+            Hi, I&rsquo;m <span class="gradient-text">Kenny Yip</span>.
+          </h1>
+          <p class="hero-subtitle">
+            Management Information Systems student turning raw operational data and business requirements into clear, reliable systems and human-centered digital tools.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">Explore Projects</a>
+            <a href="assets/Kenny_Yip_Resume.pdf" download="Kenny_Yip_Resume.pdf" class="btn btn-secondary">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              Download Resume (PDF)
+            </a>
+            <button type="button" class="btn btn-ghost" id="hero-ai-trigger">
+              Ask Portfolio Assistant
+            </button>
+          </div>
+          <dl class="hero-metrics">
+            <div>
+              <dt>Focus</dt>
+              <dd>MIS &amp; Analytics</dd>
+            </div>
+            <div>
+              <dt>Coursework</dt>
+              <dd>MIS 3305 &amp; SQL</dd>
+            </div>
+            <div>
+              <dt>GitHub</dt>
+              <dd><a href="https://github.com/Thunderbolt0724" target="_blank" rel="noopener noreferrer">@Thunderbolt0724</a></dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="profile-card">
+            <img src="assets/avatar.svg" alt="Stylized geometric monogram and data-system illustration representing Kenny Yip" class="profile-illustration" width="380" height="380">
+            <div class="profile-card-footer">
+              <div>
+                <p class="profile-name">Kenny Yip</p>
+                <p class="profile-role">B.B.A. Management Information Systems</p>
+              </div>
+              <span class="badge">Class of 2027</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me & Education -->
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">About Me</p>
+          <h2 id="about-heading">Background, Interests &amp; Goals</h2>
+          <p class="section-lead">Bridging business analysis, structured data, and modern web presentation.</p>
+        </div>
+
+        <div class="about-grid">
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">01</div>
+            <h3>Background</h3>
+            <p>
+              I am an undergraduate Management Information Systems (MIS) student passionate about understanding how organizations turn information into better decisions. My academic path blends core business fundamentals—operations, finance, and project management—with hands-on technical workflows in SQL, web technologies, and data visualization.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">02</div>
+            <h3>Interests</h3>
+            <p>
+              Outside of coursework, I explore business intelligence dashboards, workflow automation, accessible UI design, and practical applications of generative AI in software documentation and prototyping. I enjoy breaking down messy, manual processes into clean digital workflows.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">03</div>
+            <h3>Goals</h3>
+            <p>
+              My near-term goal is to secure an internship in Business Systems Analysis, Data Analytics, or IT Consulting where I can collaborate with cross-functional teams. Long-term, I aim to grow into a Product or Systems Lead who translates user needs into scalable technology solutions.
+            </p>
+          </article>
+        </div>
+
+        <div class="education-banner card reveal" aria-labelledby="education-heading">
+          <div class="edu-main">
+            <p class="section-tag">Education</p>
+            <h3 id="education-heading">B.B.A. in Management Information Systems</h3>
+            <p class="edu-school">University / College Name &bull; Expected Graduation: May 2027</p>
+            <p class="edu-coursework">
+              <strong>Relevant Coursework:</strong> MIS 3305 (Web &amp; Information Systems), Database Management &amp; SQL, Business Data Analytics, Systems Analysis &amp; Design, Information Security Fundamentals.
+            </p>
+          </div>
+          <div class="edu-highlights">
+            <span class="pill">MIS 3305</span>
+            <span class="pill">Data Modeling</span>
+            <span class="pill">Systems Design</span>
+            <span class="pill">Web Foundations</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section-alt" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">Capabilities</p>
+          <h2 id="skills-heading">Relevant Skills &amp; Toolkit</h2>
+          <p class="section-lead">Technical foundations paired with analytical and communication skills.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="card skill-card reveal">
+            <h3>Data &amp; Analytics</h3>
+            <ul class="skill-list">
+              <li><span>SQL &amp; Relational Databases</span><span class="skill-level">Proficient</span></li>
+              <li><span>Excel Modeling &amp; PivotTables</span><span class="skill-level">Proficient</span></li>
+              <li><span>Power BI / Tableau Dashboards</span><span class="skill-level">Intermediate</span></li>
+              <li><span>Data Cleaning &amp; KPI Design</span><span class="skill-level">Proficient</span></li>
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3>Web &amp; Technical</h3>
+            <ul class="skill-list">
+              <li><span>HTML5 &amp; Semantic Markup</span><span class="skill-level">Proficient</span></li>
+              <li><span>CSS3, Flexbox &amp; Responsive Grid</span><span class="skill-level">Proficient</span></li>
+              <li><span>JavaScript (DOM, Accessibility)</span><span class="skill-level">Intermediate</span></li>
+              <li><span>Git &amp; GitHub Pages Hosting</span><span class="skill-level">Proficient</span></li>
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3>Business &amp; Emerging Tech</h3>
+            <ul class="skill-list">
+              <li><span>Systems Analysis &amp; BPMN</span><span class="skill-level">Proficient</span></li>
+              <li><span>Requirements Documentation</span><span class="skill-level">Proficient</span></li>
+              <li><span>AI-Assisted Prototyping &amp; QA</span><span class="skill-level">Proficient</span></li>
+              <li><span>Stakeholder Communication</span><span class="skill-level">Proficient</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">Featured Work</p>
+          <h2 id="projects-heading">Projects &amp; Coursework</h2>
+          <p class="section-lead">Filter by focus area or open any card for full problem-solution details.</p>
+        </div>
+
+        <div class="filter-bar reveal" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All Projects</button>
+          <button type="button" class="filter-btn" data-filter="analytics" aria-pressed="false">Analytics &amp; SQL</button>
+          <button type="button" class="filter-btn" data-filter="systems" aria-pressed="false">Systems &amp; Strategy</button>
+          <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web &amp; AI</button>
+        </div>
+
+        <div class="projects-grid">
+          <article class="card project-card reveal" data-category="analytics">
+            <div class="project-thumb">
+              <img src="assets/project-dashboard.svg" alt="Illustration of an inventory and retail KPI analytics dashboard" width="480" height="260">
+            </div>
+            <div class="project-body">
+              <span class="project-tag">Coursework &bull; Analytics &amp; SQL</span>
+              <h3>Retail Inventory &amp; Sales KPI Dashboard</h3>
+              <p>
+                Designed a normalized relational schema and KPI reporting workbook to identify slow-moving SKUs, seasonal demand spikes, and reorder thresholds across multi-category retail datasets.
+              </p>
+              <div class="tag-row">
+                <span class="tag">SQL</span>
+                <span class="tag">Excel</span>
+                <span class="tag">KPI Design</span>
+              </div>
+              <button type="button" class="btn btn-sm btn-secondary project-detail-btn" data-project="retail-kpi">
+                View Case Study
+              </button>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-category="systems">
+            <div class="project-thumb">
+              <img src="assets/project-workflow.svg" alt="Diagram showing automated member onboarding and event registration workflow" width="480" height="260">
+            </div>
+            <div class="project-body">
+              <span class="project-tag">Coursework &bull; Systems &amp; Strategy</span>
+              <h3>Campus Organization Workflow Redesign</h3>
+              <p>
+                Mapped as-is vs. to-be member onboarding and event check-in workflows using BPMN, cutting manual spreadsheet reconciliation steps and defining clear database entity relationships.
+              </p>
+              <div class="tag-row">
+                <span class="tag">BPMN</span>
+                <span class="tag">ER Modeling</span>
+                <span class="tag">Requirements</span>
+              </div>
+              <button type="button" class="btn btn-sm btn-secondary project-detail-btn" data-project="campus-workflow">
+                View Case Study
+              </button>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" data-category="web">
+            <div class="project-thumb">
+              <img src="assets/project-portfolio.svg" alt="Preview of responsive personal portfolio architecture and client-side assistant" width="480" height="260">
+            </div>
+            <div class="project-body">
+              <span class="project-tag">MIS 3305 &bull; Web &amp; AI</span>
+              <h3>AI-Assisted Portfolio &amp; Static Assistant</h3>
+              <p>
+                Built and deployed a zero-backend responsive portfolio on GitHub Pages featuring WCAG-friendly keyboard navigation, dark/light theming, and an interactive client-side Q&amp;A assistant.
+              </p>
+              <div class="tag-row">
+                <span class="tag">HTML / CSS / JS</span>
+                <span class="tag">Accessibility</span>
+                <span class="tag">GitHub Pages</span>
+              </div>
+              <button type="button" class="btn btn-sm btn-secondary project-detail-btn" data-project="portfolio-ai">
+                View Case Study
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Resume -->
+    <section class="section section-alt" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">Experience &amp; Accomplishments</p>
+          <h2 id="experience-heading">Applied Experience &amp; Resume</h2>
+          <p class="section-lead">Practical teamwork, data organization, and leadership experience.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="card timeline-item reveal">
+            <div class="timeline-meta">
+              <span class="timeline-date">2025 &ndash; Present</span>
+              <span class="badge">Leadership</span>
+            </div>
+            <h3>MIS Student Project Lead &amp; Peer Collaborator</h3>
+            <p class="timeline-org">University MIS Case &amp; Coursework Teams</p>
+            <ul>
+              <li>Coordinated requirements gathering, task milestones, and final slide decks across 4-person MIS project teams.</li>
+              <li>Translated business problem statements into ER diagrams, SQL query prototypes, and executive summaries.</li>
+            </ul>
+          </article>
+
+          <article class="card timeline-item reveal">
+            <div class="timeline-meta">
+              <span class="timeline-date">Summer 2025</span>
+              <span class="badge">Experience</span>
+            </div>
+            <h3>Operations &amp; Data Support Associate (Sample Role)</h3>
+            <p class="timeline-org">Local Business / Campus Department</p>
+            <ul>
+              <li>Standardized weekly inventory and customer intake spreadsheets, reducing duplicate entries and lookup errors.</li>
+              <li>Prepared recurring summary reports for managers to track weekly service volume and turnaround times.</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="resume-cta-card card reveal">
+          <div>
+            <h3>Want the full overview?</h3>
+            <p>Download or preview my formatted one-page resume in PDF format.</p>
+          </div>
+          <div class="resume-cta-actions">
+            <a href="assets/Kenny_Yip_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              Preview PDF
+            </a>
+            <a href="assets/Kenny_Yip_Resume.pdf" download="Kenny_Yip_Resume.pdf" class="btn btn-primary">
+              Download Resume (PDF)
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-card card reveal">
+          <div class="contact-info">
+            <p class="section-tag">Contact</p>
+            <h2 id="contact-heading">Let&rsquo;s Connect</h2>
+            <p>
+              I welcome opportunities to discuss MIS internships, analytics projects, or technology collaborations. Reach out directly by email or connect on GitHub and LinkedIn.
+            </p>
+          </div>
+
+          <div class="contact-links">
+            <div class="contact-item">
+              <span class="contact-label">Professional Email</span>
+              <div class="contact-row">
+                <a href="mailto:kenny.yip.mis@example.com" class="contact-value" id="email-link">kenny.yip.mis@example.com</a>
+                <button type="button" class="btn btn-sm btn-secondary" id="copy-email-btn" aria-label="Copy email address">
+                  Copy
+                </button>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-label">Networking &amp; Code</span>
+              <div class="social-row">
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                  LinkedIn Profile
+                </a>
+                <a href="https://github.com/Thunderbolt0724" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                  GitHub (@Thunderbolt0724)
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Kenny Yip &bull; Built with HTML, CSS &amp; JavaScript for MIS 3305</p>
+      <a href="#top" class="footer-top-link">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <p class="project-tag" id="modal-category"></p>
+          <h3 id="modal-title"></h3>
+        </div>
+        <button type="button" class="icon-btn" id="modal-close" aria-label="Close case study">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Interactive Client-Side Portfolio Assistant & Command Palette -->
+  <div class="modal-backdrop" id="assistant-modal" role="dialog" aria-modal="true" aria-labelledby="assistant-title" hidden>
+    <div class="modal-panel assistant-panel">
+      <div class="modal-header">
+        <div>
+          <p class="section-tag">Client-Side Interactive Feature</p>
+          <h3 id="assistant-title">Ask Kenny&rsquo;s Portfolio</h3>
+        </div>
+        <button type="button" class="icon-btn" id="assistant-close" aria-label="Close portfolio assistant">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="assistant-chips" aria-label="Suggested questions">
+        <button type="button" class="chip-btn" data-query="skills">What are Kenny's top skills?</button>
+        <button type="button" class="chip-btn" data-query="projects">Summarize his projects</button>
+        <button type="button" class="chip-btn" data-query="education">Education &amp; goals</button>
+        <button type="button" class="chip-btn" data-query="contact">Contact &amp; resume</button>
+      </div>
+
+      <div class="assistant-log" id="assistant-log" aria-live="polite">
+        <div class="assistant-msg bot">
+          Hi! I run 100% locally in your browser with no backend or database. Ask me about Kenny&rsquo;s skills, education, projects, experience, or resume, or type a section name to jump there.
+        </div>
+      </div>
+
+      <form class="assistant-form" id="assistant-form">
+        <label for="assistant-input" class="sr-only">Ask a question about Kenny Yip</label>
+        <input type="text" id="assistant-input" placeholder="Ask about skills, SQL projects, goals, or resume..." autocomplete="off">
+        <button type="submit" class="btn btn-primary btn-sm">Ask</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Live Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
