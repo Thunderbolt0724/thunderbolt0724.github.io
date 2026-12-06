@@ -431,6 +431,12 @@ h3 {
   background: var(--bg-alt);
 }
 
+.profile-headshot {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center top;
+}
+
 .profile-card-footer {
   display: flex;
   align-items: center;
@@ -620,7 +626,7 @@ h3 {
 
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.25rem;
 }
 

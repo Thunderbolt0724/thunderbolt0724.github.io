@@ -126,41 +126,53 @@
 
   // 5. Case Study Modal Data & Handlers
   const caseStudies = {
-    "retail-kpi": {
-      category: "Coursework • Analytics & SQL",
-      title: "Retail Inventory & Sales KPI Dashboard",
+    "inventory-erp": {
+      category: "Custom Made Inventory • Operations & ERP",
+      title: "Automated Inventory & Odoo 17 Freight Buildout",
       overview:
-        "Built a structured analytical model to help store managers spot stockout risks, slow-moving SKUs, and margin drivers.",
+        "Delivered three high-impact operational systems initiatives during my Summer 2026 Operations Internship in St. Petersburg, FL.",
       highlights: [
-        "Normalized product, supplier, and transaction tables into a 3NF relational model before querying.",
-        "Created SQL views for sell-through rate, days of inventory on hand, and category gross margin.",
-        "Summarized findings in a clean executive dashboard with conditional alerts for reorder points."
+        "Engineered an automated inventory replenishment worksheet integrated into Claude Enterprise, giving leadership full visibility across 12,000 SKUs and reducing stockouts by 20%.",
+        "Architected freight services buildout in Odoo 17 ERP, achieving 100% coverage of freight lanes across 18 domestic and international carriers with 2 years of cost history.",
+        "Analyzed vendor shipping datasets to uncover a 22% lead-time variance discrepancy and implemented a fix that boosted forecasting accuracy by 55%."
       ],
-      outcome: "Demonstrated end-to-end data literacy from raw tables to actionable business KPIs."
+      outcome: "Improved inventory visibility, carrier rate comparisons, and supply chain forecast reliability."
     },
-    "campus-workflow": {
-      category: "Coursework • Systems & Strategy",
-      title: "Campus Organization Workflow Redesign",
+    "procurement-db": {
+      category: "Trinity Services Group • Procurement & Data",
+      title: "Procurement Database & Contract Consolidation",
       overview:
-        "Analyzed a manual student-club onboarding and event attendance workflow to reduce duplicate data entry and missed follow-ups.",
+        "Modernized purchasing data and contract visibility across multi-facility foodservice operations during my Winter 2025–2026 Procurement Internship in Oldsmar, FL.",
       highlights: [
-        "Interviewed stakeholders to document current pain points and build an As-Is BPMN process diagram.",
-        "Proposed a To-Be workflow integrating digital check-in forms with a single member roster.",
-        "Drafted an Entity-Relationship diagram and functional requirements specification."
+        "Researched and transformed 1,400+ product descriptions into a clear decision-making tool, driving $80,000 in monthly savings and a 24% increase in contract utilization.",
+        "Consolidated distributor and account data in Smartsheet, integrating internal business unit details across 360 facilities and 71 distribution centers.",
+        "Validated and consolidated 480 contracts into one unified spreadsheet detailing products, pricing, and rebate structures."
       ],
-      outcome: "Cut projected manual spreadsheet reconciliation steps by over 60% in the proposed design."
+      outcome: "Enabled order guide optimization and reduced net pricing across all 360 facilities."
+    },
+    "wags-for-tags": {
+      category: "501(c)(3) Nonprofit • Leadership",
+      title: "Wags For Tags — National Rescue Impact",
+      overview:
+        "Founded and led a 501(c)(3) nonprofit organization providing free custom pet ID tags for dogs and cats awaiting adoption nationwide (Jan 2023 – Dec 2025).",
+      highlights: [
+        "Structured the nonprofit from the ground up, forming a board of directors, securing funding, and completing all state and federal filings.",
+        "Distributed 10,000+ custom pet ID tags to 76+ animal shelters, rescue groups, and foster homes across 30 states.",
+        "Raised over $5,500 through community outreach, merchandise sales, and donation campaigns."
+      ],
+      outcome: "Created lasting operational infrastructure supporting animal welfare across 30 U.S. states."
     },
     "portfolio-ai": {
       category: "MIS 3305 • Web & AI",
       title: "AI-Assisted Portfolio & Static Assistant",
       overview:
-        "Designed and built this responsive personal portfolio website using pure HTML5, CSS3, and vanilla JavaScript hosted on GitHub Pages.",
+        "Designed and deployed this personal portfolio website using pure HTML5, CSS3, and vanilla JavaScript hosted on GitHub Pages.",
       highlights: [
         "Implemented semantic HTML landmarks, skip links, keyboard shortcuts (Ctrl+K), and dark/light theme persistence.",
-        "Added a zero-backend client-side Portfolio Assistant to let visitors query skills, projects, and contact info.",
-        "Documented AI collaboration, verification checks, and accessibility trade-offs in a 700+ word reflection."
+        "Added a zero-backend client-side Portfolio Assistant so visitors can query skills, internships, education, and contact info.",
+        "Documented AI collaboration, verification checks, and accessibility trade-offs in a 650+ word reflection."
       ],
-      outcome: "Meets all static hosting constraints (no backend or database) while delivering interactive UX."
+      outcome: "Meets all static GitHub Pages constraints (no backend or database) with accessible interactive UX."
     }
   };
 
@@ -190,7 +202,7 @@
         <p>${data.overview}</p>
         <h4>Key Contributions</h4>
         <ul>${data.highlights.map((item) => `<li>${item}</li>`).join("")}</ul>
-        <p><strong>Result:</strong> ${data.outcome}</p>
+        <p><strong>Impact:</strong> ${data.outcome}</p>
       `;
       openModal(projectModal, btn);
     });
@@ -277,17 +289,20 @@
   function getAssistantReply(query) {
     const q = query.toLowerCase();
 
-    if (q.includes("skill") || q.includes("sql") || q.includes("html") || q.includes("excel")) {
-      return "Kenny's core toolkit covers SQL & relational modeling, Excel/Power BI KPI dashboards, HTML5/CSS3/JavaScript, GitHub Pages, BPMN workflow design, and responsible AI-assisted prototyping.";
+    if (q.includes("skill") || q.includes("cert") || q.includes("odoo") || q.includes("excel") || q.includes("smartsheet")) {
+      return "Kenny's technical toolkit includes Odoo 17 (ERP), Smartsheet, Claude Enterprise AI workflows, Microsoft Office (MOS 2019 certified in Excel, PowerPoint, Word; Recertified Excel Associate 2025), Adobe Photoshop, Final Cut Pro X, and HTML/CSS/JS.";
     }
-    if (q.includes("project") || q.includes("work") || q.includes("portfolio") || q.includes("case")) {
-      return "Featured projects include: (1) Retail Inventory & Sales KPI Dashboard (SQL & Excel), (2) Campus Organization Workflow Redesign (BPMN & ER modeling), and (3) this AI-Assisted Portfolio & Static Assistant on GitHub Pages.";
+    if (q.includes("project") || q.includes("intern") || q.includes("work") || q.includes("wags") || q.includes("custom made") || q.includes("trinity")) {
+      return "Highlights include: (1) Operations Intern at Custom Made Inventory (12,000-SKU replenishment in Claude Enterprise, Odoo 17 freight buildout across 18 carriers, +55% forecast accuracy), (2) Procurement Intern at Trinity Services Group ($80K/mo savings across 360 facilities), and (3) Founder of Wags For Tags (10,000+ pet ID tags across 30 states).";
     }
-    if (q.includes("education") || q.includes("school") || q.includes("goal") || q.includes("major") || q.includes("about")) {
-      return "Kenny is pursuing a B.B.A. in Management Information Systems (MIS 3305, Database Management, Systems Analysis). His goal is an internship in Business Systems Analysis, Data Analytics, or IT Consulting.";
+    if (q.includes("education") || q.includes("baylor") || q.includes("gpa") || q.includes("honor") || q.includes("goal") || q.includes("major")) {
+      return "Kenny attends Baylor University (Expected Graduation: May 2029) in Baylor Business Scholars, studying Finance, MIS, and Supply Chain Management with a 3.84 GPA (1460 SAT), Dean's List (Fall 2025, Spring 2026), Baylor Distinction Award, and Baylor Faculty Scholarship.";
+    }
+    if (q.includes("interest") || q.includes("hobby") || q.includes("hobbies")) {
+      return "Outside of business and technology, Kenny enjoys Volleyball, the NBA, Sports Cards, Star Wars, Baldur's Gate 3, LEGO, Pokémon, Hunger Games, and Batman.";
     }
     if (q.includes("contact") || q.includes("email") || q.includes("linkedin") || q.includes("github") || q.includes("resume") || q.includes("pdf")) {
-      return "You can reach Kenny at kenny.yip.mis@example.com, visit github.com/Thunderbolt0724, or download his formatted PDF resume directly from the Resume buttons on this page.";
+      return "Reach Kenny at kennethcarlyip@gmail.com, connect on LinkedIn (linkedin.com/in/kenneth-c-yip), visit github.com/Thunderbolt0724, or download his official resume PDF directly from this page.";
     }
     if (q.includes("jump") || q.includes("go to")) {
       const targets = ["home", "about", "skills", "projects", "experience", "contact"];
@@ -298,7 +313,7 @@
         return `Navigating to the ${match} section.`;
       }
     }
-    return "Try asking about Kenny's skills, projects, education/goals, or contact & resume info—or use the quick buttons above!";
+    return "Try asking about Kenny's Baylor education, Odoo 17 & procurement internships, Wags For Tags, certifications, interests, or contact & resume info!";
   }
 
   function handleQuery(text) {
