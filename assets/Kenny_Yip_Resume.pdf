@@ -1,0 +1,68 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 2838 >>
+stream
+BT
+/F2 20 Tf 54 748 Td (KENNY YIP) Tj
+/F1 10 Tf 0 -16 Td (B.B.A. Management Information Systems  |  github.com/Thunderbolt0724  |  kenny.yip.mis@example.com) Tj
+ET
+0.75 w 54 722 m 558 722 l S
+BT /F2 12 Tf 54 700 Td (EDUCATION) Tj ET
+0.4 w 54 695 m 558 695 l S
+BT /F2 10 Tf 54 680 Td (Bachelor of Business Administration \(B.B.A.\) in Management Information Systems) Tj ET
+BT /F1 10 Tf 54 667 Td (University / College Name  |  Expected Graduation: May 2027) Tj ET
+BT /F1 10 Tf 54 654 Td (Relevant Coursework: MIS 3305 \(Web & Information Systems\), Database Management & SQL, Systems Analysis) Tj ET
+BT /F2 12 Tf 54 634 Td (TECHNICAL & ANALYTICAL SKILLS) Tj ET
+0.4 w 54 629 m 558 629 l S
+BT /F1 10 Tf 54 614 Td (- Data & Analytics: SQL, Relational Modeling \(3NF / ER Diagrams\), Excel PivotTables, Power BI / Tableau, KPI Design) Tj ET
+BT /F1 10 Tf 54 600 Td (- Web & Platforms: HTML5, CSS3 \(Responsive Grid/Flexbox\), JavaScript \(DOM, Accessibility\), GitHub Pages) Tj ET
+BT /F1 10 Tf 54 586 Td (- Business & Process: BPMN Workflow Mapping, Requirements Gathering, AI-Assisted Prototyping & QA) Tj ET
+BT /F2 12 Tf 54 566 Td (PROJECTS & COURSEWORK) Tj ET
+0.4 w 54 561 m 558 561 l S
+BT /F2 10 Tf 54 546 Td (Retail Inventory & Sales KPI Dashboard  |  SQL, Excel) Tj ET
+BT /F1 10 Tf 64 533 Td (- Built a normalized 3NF relational schema and SQL KPI views for sell-through rate, margin, and stockout risk.) Tj ET
+BT /F1 10 Tf 64 520 Td (- Created an executive summary workbook highlighting reorder thresholds and seasonal product trends.) Tj ET
+BT /F2 10 Tf 54 503 Td (Campus Organization Workflow Redesign  |  BPMN, ER Modeling) Tj ET
+BT /F1 10 Tf 64 490 Td (- Documented As-Is vs. To-Be onboarding and event check-in processes to eliminate duplicate spreadsheets.) Tj ET
+BT /F1 10 Tf 64 477 Td (- Delivered an Entity-Relationship diagram and functional specification reducing manual steps by 60%+.) Tj ET
+BT /F2 10 Tf 54 460 Td (AI-Assisted Personal Portfolio Website  |  HTML5, CSS3, JavaScript) Tj ET
+BT /F1 10 Tf 64 447 Td (- Engineered a responsive, accessible static portfolio on GitHub Pages with theme toggle and Ctrl+K assistant.) Tj ET
+BT /F2 12 Tf 54 427 Td (EXPERIENCE & LEADERSHIP) Tj ET
+0.4 w 54 422 m 558 422 l S
+BT /F2 10 Tf 54 407 Td (MIS Student Project Lead & Peer Collaborator  \(2025 - Present\)) Tj ET
+BT /F1 10 Tf 64 394 Td (- Coordinated requirements gathering, milestones, and technical presentations for 4-person coursework teams.) Tj ET
+BT /F2 10 Tf 54 378 Td (Operations & Data Support Associate \(Sample Role\)  \(Summer 2025\)) Tj ET
+BT /F1 10 Tf 64 365 Td (- Standardized weekly intake and inventory spreadsheets, improving data consistency and reporting speed.) Tj ET
+BT /F1 8 Tf 54 347 Td (Note: Sample MIS 3305 resume template -- update university, email, and role details before final submission.) Tj ET
+
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3286
+%%EOF
