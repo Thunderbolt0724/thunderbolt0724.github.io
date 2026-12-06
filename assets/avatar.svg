@@ -26,5 +26,5 @@
   <text x="200" y="204" text-anchor="middle" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="2">KY</text>
   <rect x="64" y="318" width="272" height="40" rx="20" fill="#0b1020" stroke="#334155" stroke-width="1.5"/>
   <circle cx="90" cy="338" r="6" fill="#34d399"/>
-  <text x="208" y="343" text-anchor="middle" fill="#cbd5e1" font-family="monospace" font-size="14" font-weight="600">DATA &bull; SYSTEMS &bull; WEB</text>
+  <text x="208" y="343" text-anchor="middle" fill="#cbd5e1" font-family="monospace" font-size="14" font-weight="600">DATA &#8226; SYSTEMS &#8226; WEB</text>
 </svg>
